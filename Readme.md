@@ -180,8 +180,6 @@ User passwords are hashed using bcrypt before being stored in the PostgreSQL dat
 
 ## 👨‍💻 Author
 
-Sanjay Repaka
-
+R Sanjay
 B.Tech CSE Student | Full Stack Development | DSA | AI/ML
-
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/sanjay7978
